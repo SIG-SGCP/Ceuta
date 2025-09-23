@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_57a4f7dd8942e2e5b03ca522dab8e56c {
+                #map_6f4750cd67c2b3e95117138b034d992d {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -97,16 +97,46 @@
 <body>
     
     
-            <div class="folium-map" id="map_57a4f7dd8942e2e5b03ca522dab8e56c" ></div>
+<script>
+window.onload = function() {
+    var map = map_6f4750cd67c2b3e95117138b034d992d;
+
+    var btn = L.DomUtil.create('button');
+    btn.innerHTML = '🌍';
+   // btn.style.fontSize = '32px';
+    btn.title = 'Mapa completo';
+    btn.style.position = 'absolute';
+    btn.style.top = '122px';
+    btn.style.left = '10px';
+    btn.style.zIndex = 400;
+    btn.style.backgroundColor = 'white';
+    btn.style.border = '1,5px solid';
+    btn.style.borderColor = '#C9C9C9';
+    btn.style.boxShadow = 'none';
+    btn.style.padding = '9px';
+    btn.style.borderRadius = '5px';
+    btn.style.alignItems = 'center';
+    btn.style.justifyContent = 'center';
+    btn.style.cursor = 'pointer';
+
+    map.getContainer().appendChild(btn);
+
+    btn.onclick = function() {
+        map.setView([35.8894, -5.3213], 14);
+    };
+};
+</script>
+    
+            <div class="folium-map" id="map_6f4750cd67c2b3e95117138b034d992d" ></div>
         
 </body>
 <script>
     
     
-            var map_57a4f7dd8942e2e5b03ca522dab8e56c = L.map(
-                "map_57a4f7dd8942e2e5b03ca522dab8e56c",
+            var map_6f4750cd67c2b3e95117138b034d992d = L.map(
+                "map_6f4750cd67c2b3e95117138b034d992d",
                 {
-                    center: [35.89022, -5.33233],
+                    center: [35.8894, -5.3213],
                     crs: L.CRS.EPSG3857,
                     ...{
   "zoom": 14,
@@ -116,13 +146,13 @@
 
                 }
             );
-            L.control.scale().addTo(map_57a4f7dd8942e2e5b03ca522dab8e56c);
+            L.control.scale().addTo(map_6f4750cd67c2b3e95117138b034d992d);
 
             
 
         
     
-            var tile_layer_0b0caaaa899ea749d4040108393791dd = L.tileLayer(
+            var tile_layer_6667b4e08e1b0da918ab76f13522d144 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -139,52 +169,46 @@
             );
         
     
-            tile_layer_0b0caaaa899ea749d4040108393791dd.addTo(map_57a4f7dd8942e2e5b03ca522dab8e56c);
+            tile_layer_6667b4e08e1b0da918ab76f13522d144.addTo(map_6f4750cd67c2b3e95117138b034d992d);
         
     
-            var feature_group_1b87deabb69151cd02111cc2f5c0ea07 = L.featureGroup(
+            var feature_group_4ea16ab281eb1b9e3cbcb435f02229be = L.featureGroup(
                 {
 }
             );
         
     
-            feature_group_1b87deabb69151cd02111cc2f5c0ea07.addTo(map_57a4f7dd8942e2e5b03ca522dab8e56c);
+            feature_group_4ea16ab281eb1b9e3cbcb435f02229be.addTo(map_6f4750cd67c2b3e95117138b034d992d);
         
     
-            var feature_group_sub_group_b10b5ffc5a5df620e81bcffefb1dc6e9 = L.featureGroup.subGroup(
-                feature_group_1b87deabb69151cd02111cc2f5c0ea07
+            var feature_group_sub_group_e1787622acaf5c2a4c4b5fe336172bb5 = L.featureGroup.subGroup(
+                feature_group_4ea16ab281eb1b9e3cbcb435f02229be
             );
         
     
-        function geo_json_058b33f953db3b8a8361363a34b26250_styler(feature) {
-            switch(feature.properties.OBJECTID) {
-                default:
-                    return {"color": "red", "fillColor": "#ff0000", "weight": 1.2};
-            }
-        }
 
-        function geo_json_058b33f953db3b8a8361363a34b26250_onEachFeature(feature, layer) {
+        function geo_json_2498f1ad7107e66807f02ab4ea610909_onEachFeature(feature, layer) {
 
             layer.on({
             });
         };
-        var geo_json_058b33f953db3b8a8361363a34b26250 = L.geoJson(null, {
-                onEachFeature: geo_json_058b33f953db3b8a8361363a34b26250_onEachFeature,
+        var geo_json_2498f1ad7107e66807f02ab4ea610909 = L.geoJson(null, {
+                onEachFeature: geo_json_2498f1ad7107e66807f02ab4ea610909_onEachFeature,
             
-                style: geo_json_058b33f953db3b8a8361363a34b26250_styler,
             ...{
 }
         });
 
-        function geo_json_058b33f953db3b8a8361363a34b26250_add (data) {
-            geo_json_058b33f953db3b8a8361363a34b26250
+        function geo_json_2498f1ad7107e66807f02ab4ea610909_add (data) {
+            geo_json_2498f1ad7107e66807f02ab4ea610909
                 .addData(data);
         }
-            geo_json_058b33f953db3b8a8361363a34b26250_add({"crs": {"properties": {"name": "urn:ogc:def:crs:EPSG::4258"}, "type": "name"}, "features": [{"geometry": {"coordinates": [[[[-5.331755599999951, 35.890750800000035], [-5.331911099999957, 35.89071450000006], [-5.331807, 35.89096960000006], [-5.331344899999976, 35.89111660000003], [-5.331243899999947, 35.891075700000044], [-5.331019799999979, 35.89074070000004], [-5.330956599999979, 35.890579100000025], [-5.331561399999941, 35.890373], [-5.331682, 35.89060770000003], [-5.331755599999951, 35.890750800000035]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "BDA. TERRONES, S/N", "EMAIL": "ceip.valleinclan@educeuta.es", "ID": "C02", "LE1": " ", "LE2": "230 261", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP RAM\u00d3N MAR\u00cdA DEL VALLE INCL\u00c1N", "OBJECTID": 1, "Shape_Area": 4.1464723999216846e-07, "Shape_Leng": 265.229866153, "Shape_Length": 0.0026693954480716472, "Telefono": 956502304.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.346723, 35.881444300000055], [-5.345254, 35.88179950000006], [-5.345148599999959, 35.88147730000003], [-5.345590799999968, 35.88135280000006], [-5.345803499999931, 35.88120440000006], [-5.345881199999951, 35.88119240000003], [-5.346549099999947, 35.881235900000036], [-5.346687899999949, 35.88125990000003], [-5.346758199999954, 35.88132290000004], [-5.346708199999966, 35.881339300000036], [-5.346723, 35.881444300000055]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "BDA. PRINCIPE ALFONSO", "EMAIL": "ceip.reinasofia@educeuta.es", "ID": "C01", "LE1": "101 103 106", "LE2": "201 211 230", "LE3": "304a", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP REINA SOF\u00cdA", "OBJECTID": 2, "Shape_Area": 5.354810850185949e-07, "Shape_Leng": 349.473984015, "Shape_Length": 0.003710932804627699, "Telefono": 956521001.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.331612063999955, 35.88140287600004], [-5.332228965999946, 35.88157870400005], [-5.332108342999959, 35.881837424000025], [-5.33205378699995, 35.881975615000044], [-5.331965841999931, 35.88209954900003], [-5.331804413999976, 35.882215967000036], [-5.331600615999946, 35.88226166100003], [-5.331471429999965, 35.88222839700006], [-5.331420777999938, 35.88212504100005], [-5.331427916999928, 35.88199373300006], [-5.33149859699995, 35.881780701000025], [-5.331612063999955, 35.88140287600004]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "BDA.GRAL.ORGAZ-AV.REYES CAT\u00d3LICOS,S/N", "EMAIL": "ceip.garcialorca@me-ceuta.org", "ID": "C03", "LE1": " ", "LE2": "202 232", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP FEDERICO GARC\u00cdA LORCA", "OBJECTID": 3, "Shape_Area": 4.4573163222068443e-07, "Shape_Leng": 267.120100027, "Shape_Length": 0.0026342986768805973, "Telefono": 956507088.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.325198899999975, 35.88669330000005], [-5.32537009999993, 35.886869700000034], [-5.32574, 35.88699980000007], [-5.326046398999949, 35.88736620000003], [-5.325904799999932, 35.887445], [-5.325864700999944, 35.887402200000054], [-5.32559509999993, 35.88755770000006], [-5.325404899999967, 35.88766750000008], [-5.32537439999993, 35.887685], [-5.325336299999947, 35.887707], [-5.325233299999979, 35.88776430000007], [-5.324628300999962, 35.888100800000075], [-5.324493100999973, 35.88793810000004], [-5.325019299999951, 35.88736620000003], [-5.325089, 35.887066600000026], [-5.324898799999971, 35.88684910000006], [-5.325198899999975, 35.88669330000005]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "POLIG.AV.DE \u00c1FRICA S/N", "EMAIL": "ies.abyla@me-ceuta.org", "ID": "C11", "LE1": "102", "LE2": "201 205 210 230", "LE3": "304", "LE4": " ", "LE5": "551", "NOMBRE": "IES ABYLA", "OBJECTID": 4, "Shape_Area": 8.531409933671556e-07, "Shape_Leng": 464.600451303, "Shape_Length": 0.004679769138634783, "Telefono": 856205200.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.345300399999928, 35.873095], [-5.344292799999948, 35.87324640000003], [-5.343985600999929, 35.87317470000005], [-5.343695599999933, 35.87298550000003], [-5.343848799999932, 35.87280950000007], [-5.34387339999995, 35.872725600000024], [-5.343878299999972, 35.87271270000008], [-5.343902699999944, 35.87264820000007], [-5.344320899999957, 35.87275230000006], [-5.34436, 35.872763], [-5.34436779899994, 35.87273750000003], [-5.344380099999967, 35.87274130000003], [-5.344438298999933, 35.87257180000006], [-5.344772299999931, 35.87267590000005], [-5.344783099999972, 35.87266280000006], [-5.34481489999996, 35.87266570000003], [-5.344819299999926, 35.872623600000054], [-5.345238299999949, 35.872635900000034], [-5.345300399999928, 35.873095]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "BDA. PR\u00cdNCIPE FELIPE, S/N", "EMAIL": "ceip.principefelipe@educeuta.es", "ID": "C09", "LE1": "103", "LE2": "230 261", "LE3": " ", "LE4": " ", "LE5": "551 580", "NOMBRE": "CEIP PR\u00cdNCIPE FELIPE", "OBJECTID": 5, "Shape_Area": 7.554110180688514e-07, "Shape_Leng": 395.096911969, "Shape_Length": 0.004097959288809789, "Telefono": 695856850.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.371300699999949, 35.915161400000045], [-5.371417, 35.915062900000066], [-5.371729499999958, 35.914926], [-5.37176470299994, 35.914970512000025], [-5.371916820999957, 35.91520479900004], [-5.371927537999966, 35.91522008900006], [-5.371827877999976, 35.91526975600004], [-5.371726500999955, 35.91531111000006], [-5.371300699999949, 35.915161400000045]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "BDA. BENZU", "EMAIL": "ceip.picasso@educeuta.es", "ID": "C05", "LE1": " ", "LE2": "230 231", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP PABLO RUIZ PICASSO", "OBJECTID": 6, "Shape_Area": 1.2935195018559533e-07, "Shape_Leng": 147.094064282, "Shape_Length": 0.0015205301153909832, "Telefono": 956520074.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.333225200999948, 35.89096730000006], [-5.332168399999944, 35.89106910000004], [-5.332529199999954, 35.89020130000006], [-5.333199799999932, 35.89037620000005], [-5.333225200999948, 35.89096730000006]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "CALDER\u00d3N DE LA BARCA 28", "EMAIL": "ies.almina@educeuta.es", "ID": "C13", "LE1": "102", "LE2": "203 260", "LE3": " ", "LE4": "405 406", "LE5": " ", "NOMBRE": "IES ALMINA", "OBJECTID": 7, "Shape_Area": 6.3615574643931e-07, "Shape_Leng": 326.987753012, "Shape_Length": 0.003286186712258713, "Telefono": 956521020.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.32166050099994, 35.88676510000005], [-5.321752099999969, 35.886661900000036], [-5.322459799999933, 35.886162400000046], [-5.323187, 35.88669870000007], [-5.323063899999966, 35.88689020000004], [-5.322805799999969, 35.887245], [-5.322759399999939, 35.88731580000007], [-5.32166050099994, 35.88676510000005]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "AVDA. DE AFRICA, 5", "EMAIL": "ceip.marenostrum@educeuta.es", "ID": "C06", "LE1": " ", "LE2": "230", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP MARE NOSTRUM", "OBJECTID": 8, "Shape_Area": 9.059739780745625e-07, "Shape_Leng": 382.538496961, "Shape_Length": 0.0038879941516603367, "Telefono": 956506246.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.331964374999927, 35.88591866100006], [-5.332014152999932, 35.885717363000026], [-5.332055415999946, 35.885425604000034], [-5.332069842999942, 35.885318003000066], [-5.332566309999947, 35.88535844100005], [-5.332481113999961, 35.88565105300006], [-5.332548760999941, 35.88565927800005], [-5.332550298999934, 35.88571171700005], [-5.332744592999973, 35.88574133000003], [-5.332705544999953, 35.88580886500006], [-5.332590893999964, 35.885796784000036], [-5.332569000999968, 35.88584967700007], [-5.332496125999967, 35.885863018000066], [-5.332452057999944, 35.88595926900007], [-5.331964374999927, 35.88591866100006]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "AV. JOS\u00c9 SANTOS, S/N.", "EMAIL": "ceip.ramonycajal@educeuta.es", "ID": "C04", "LE1": "103 106", "LE2": "230", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP SANTIAGO RAM\u00d3N Y CAJAL", "OBJECTID": 9, "Shape_Area": 3.1969828520531333e-07, "Shape_Leng": 262.999649789, "Shape_Length": 0.0026504637382491238, "Telefono": 696200090.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.330193131999977, 35.88434086500007], [-5.330157909999969, 35.88423899800006], [-5.330120940999961, 35.884077543000046], [-5.330345770999941, 35.88404932900005], [-5.330429189999961, 35.88429574000003], [-5.330193131999977, 35.88434086500007]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "CALLE BAR\u00d3 ALEGRET, 14", "EMAIL": "cc.severoochoa@educeuta.es", "ID": "C12", "LE1": "103", "LE2": "203 230 260", "LE3": "301 308", "LE4": "402", "LE5": "501 550 551", "NOMBRE": "CC SEVERO OCHOA", "OBJECTID": 10, "Shape_Area": 6.254594961496705e-08, "Shape_Leng": 100.774915961, "Shape_Length": 0.001000491781655129, "Telefono": 655622856.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.323421620999966, 35.887899307000055], [-5.322876959999974, 35.88756403600007], [-5.323157678999962, 35.887141246000056], [-5.323320004999971, 35.88692942600005], [-5.323449897999978, 35.886861328000066], [-5.323552936999931, 35.88687722000003], [-5.323857694999958, 35.887026339000045], [-5.324043897999957, 35.88713005500006], [-5.323421620999966, 35.887899307000055]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "POL\u00cdGONO VIRGEN DE \u00c1FRICA", "EMAIL": "ceip.ciudaddeceuta@educeuta.es", "ID": "C14", "LE1": "103", "LE2": "230", "LE3": " ", "LE4": "407", "LE5": " ", "NOMBRE": "CEIP CIUDAD DE CEUTA", "OBJECTID": 11, "Shape_Area": 6.412528378828981e-07, "Shape_Leng": 320.818781652, "Shape_Length": 0.003206719643726164, "Telefono": 625868768.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.304961224999943, 35.889483279000046], [-5.304713938999953, 35.88950694400006], [-5.304670920999968, 35.88935958600007], [-5.304910735999954, 35.88934552300003], [-5.304961224999943, 35.889483279000046]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "MAR\u00cdA SALUD TEJERO, 3", "EMAIL": "concertada.gema.belmonte@educeuta.es", "ID": "C07", "LE1": " ", "LE2": "208 230", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CC BEATRIZ DE SILVA", "OBJECTID": 12, "Shape_Area": 3.560178665268374e-08, "Shape_Leng": 76.9560329622, "Shape_Length": 0.0007888684016772582, "Telefono": 956513702.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.335563114999957, 35.88966135000004], [-5.335262137999962, 35.889592082000036], [-5.335288481999953, 35.88944132100005], [-5.335322247999954, 35.88924391000006], [-5.33563271099996, 35.88903754000006], [-5.335686169999974, 35.889061541000046], [-5.335589057999925, 35.88964653600004], [-5.335563114999957, 35.88966135000004]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "BDA.DE LA LIBERTAD, S/N", "EMAIL": "ceip.rosaliadecastro@educeuta.es", "ID": "C08", "LE1": " ", "LE2": "230 260", "LE3": "304a", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP ROSAL\u00cdA DE CASTRO", "OBJECTID": 13, "Shape_Area": 1.6845470102759806e-07, "Shape_Leng": 177.346990612, "Shape_Length": 0.0017164378862192628, "Telefono": 620866850.0}, "type": "Feature"}, {"geometry": {"coordinates": [[[[-5.320204542999932, 35.88919779400004], [-5.319785070999956, 35.88888393900004], [-5.320009218999928, 35.88865602200008], [-5.320310932999973, 35.88870087000004], [-5.320306897999956, 35.889064646000065], [-5.320204542999932, 35.88919779400004]]]], "type": "MultiPolygon"}, "properties": {"Direccion": "AV. SAN JUAN DE DIOS, 1", "EMAIL": "ies.puertasdelcampo@educeuta.es", "ID": "C10", "LE1": "102", "LE2": "230 233", "LE3": "307", "LE4": " ", "LE5": "551 580", "NOMBRE": "IES PUERTAS DEL CAMPO", "OBJECTID": 14, "Shape_Area": 1.7867605856023673e-07, "Shape_Leng": 169.348489598, "Shape_Length": 0.0016803308925295531, "Telefono": 650241033.0}, "type": "Feature"}], "name": "colesCeutaLatLong", "type": "FeatureCollection"});
+            geo_json_2498f1ad7107e66807f02ab4ea610909_add({"crs": {"properties": {"name": "urn:ogc:def:crs:EPSG::4258"}, "type": "name"}, "features": [{"geometry": {"coordinates": [-5.331420346999948, 35.89075684300008], "type": "Point"}, "properties": {"Direccion": "BDA. TERRONES, S/N", "EMAIL": "ceip.valleinclan@educeuta.es", "ID": "C02", "LE1": "230 261", "LE2": "", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP RAM\u00d3N MAR\u00cdA DEL VALLE INCL\u00c1N", "Telefono": 956502304}, "type": "Feature"}, {"geometry": {"coordinates": [-5.345907115999978, 35.881456308000054], "type": "Point"}, "properties": {"Direccion": "BDA. PRINCIPE ALFONSO", "EMAIL": "ceip.reinasofia@educeuta.es", "ID": "C01", "LE1": "101 103 106", "LE2": "201 211 230", "LE3": "304a", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP REINA SOF\u00cdA", "Telefono": 956521001}, "type": "Feature"}, {"geometry": {"coordinates": [-5.331778294999935, 35.88183622300005], "type": "Point"}, "properties": {"Direccion": "BDA.GRAL.ORGAZ-AV.REYES CAT\u00d3LICOS,S/N", "EMAIL": "ceip.garcialorca@me-ceuta.org", "ID": "C03", "LE1": "202 232", "LE2": "", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP FEDERICO GARC\u00cdA LORCA", "Telefono": 956507088}, "type": "Feature"}, {"geometry": {"coordinates": [-5.325260577999927, 35.88737746600003], "type": "Point"}, "properties": {"Direccion": "POLIG.AV.DE \u00c1FRICA S/N", "EMAIL": "ies.abyla@me-ceuta.org", "ID": "C11", "LE1": "102", "LE2": "201 205 210 230", "LE3": "304", "LE4": "551", "LE5": "", "NOMBRE": "IES ABYLA", "Telefono": 856205200}, "type": "Feature"}, {"geometry": {"coordinates": [-5.34454242399994, 35.87292084400008], "type": "Point"}, "properties": {"Direccion": "BDA. PR\u00cdNCIPE FELIPE, S/N", "EMAIL": "ceip.principefelipe@educeuta.es", "ID": "C09", "LE1": "103", "LE2": "230 261", "LE3": "551 580", "LE4": " ", "LE5": "", "NOMBRE": "CEIP PR\u00cdNCIPE FELIPE", "Telefono": 695856850}, "type": "Feature"}, {"geometry": {"coordinates": [-5.37164391999994, 35.91513383400007], "type": "Point"}, "properties": {"Direccion": "BDA. BENZU", "EMAIL": "ceip.picasso@educeuta.es", "ID": "C05", "LE1": "230 231", "LE2": "", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP PABLO RUIZ PICASSO", "Telefono": 956520074}, "type": "Feature"}, {"geometry": {"coordinates": [-5.332746844999974, 35.89067474800004], "type": "Point"}, "properties": {"Direccion": "CALDER\u00d3N DE LA BARCA 28", "EMAIL": "ies.almina@educeuta.es", "ID": "C13", "LE1": "102", "LE2": "203 260", "LE3": "405 406", "LE4": "", "LE5": " ", "NOMBRE": "IES ALMINA", "Telefono": 956521020}, "type": "Feature"}, {"geometry": {"coordinates": [-5.322480333999977, 35.886736520000056], "type": "Point"}, "properties": {"Direccion": "AVDA. DE AFRICA, 5", "EMAIL": "ceip.marenostrum@educeuta.es", "ID": "C06", "LE1": "230", "LE2": "", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP MARE NOSTRUM", "Telefono": 956506246}, "type": "Feature"}, {"geometry": {"coordinates": [-5.332291035999958, 35.88565089200006], "type": "Point"}, "properties": {"Direccion": "AV. JOS\u00c9 SANTOS, S/N.", "EMAIL": "ceip.ramonycajal@educeuta.es", "ID": "C04", "LE1": "103 106", "LE2": "230", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP SANTIAGO RAM\u00d3N Y CAJAL", "Telefono": 696200090}, "type": "Feature"}, {"geometry": {"coordinates": [-5.330269856999962, 35.884192892000044], "type": "Point"}, "properties": {"Direccion": "CALLE BAR\u00d3 ALEGRET, 14", "EMAIL": "cc.severoochoa@educeuta.es", "ID": "C12", "LE1": "103", "LE2": "203 230 260", "LE3": "301 308", "LE4": "402", "LE5": "501 550 551", "NOMBRE": "CC SEVERO OCHOA", "Telefono": 655622856}, "type": "Feature"}, {"geometry": {"coordinates": [-5.32344434099997, 35.887348141000075], "type": "Point"}, "properties": {"Direccion": "POL\u00cdGONO VIRGEN DE \u00c1FRICA", "EMAIL": "ceip.ciudaddeceuta@educeuta.es", "ID": "C14", "LE1": "103", "LE2": "230", "LE3": "407", "LE4": "", "LE5": " ", "NOMBRE": "CEIP CIUDAD DE CEUTA", "Telefono": 625868768}, "type": "Feature"}, {"geometry": {"coordinates": [-5.30481311799997, 35.88942443500002], "type": "Point"}, "properties": {"Direccion": "MAR\u00cdA SALUD TEJERO, 3", "EMAIL": "concertada.gema.belmonte@educeuta.es", "ID": "C07", "LE1": "208 230", "LE2": "", "LE3": " ", "LE4": " ", "LE5": " ", "NOMBRE": "CC BEATRIZ DE SILVA", "Telefono": 956513702}, "type": "Feature"}, {"geometry": {"coordinates": [-5.335483108999938, 35.889373490000025], "type": "Point"}, "properties": {"Direccion": "BDA.DE LA LIBERTAD, S/N", "EMAIL": "ceip.rosaliadecastro@educeuta.es", "ID": "C08", "LE1": "230 260", "LE2": "304a", "LE3": "", "LE4": " ", "LE5": " ", "NOMBRE": "CEIP ROSAL\u00cdA DE CASTRO", "Telefono": 620866850}, "type": "Feature"}, {"geometry": {"coordinates": [-5.320103683999946, 35.88889388900003], "type": "Point"}, "properties": {"Direccion": "AV. SAN JUAN DE DIOS, 1", "EMAIL": "ies.puertasdelcampo@educeuta.es", "ID": "C10", "LE1": "102", "LE2": "230 233", "LE3": "307", "LE4": "551 580", "LE5": "", "NOMBRE": "IES PUERTAS DEL CAMPO", "Telefono": 650241033}, "type": "Feature"}], "name": "colesCeutaLatLongPTO", "type": "FeatureCollection"});
+        geo_json_2498f1ad7107e66807f02ab4ea610909.setStyle(function(feature) {return feature.properties.style;});
 
         
     
-    geo_json_058b33f953db3b8a8361363a34b26250.bindTooltip(
+    geo_json_2498f1ad7107e66807f02ab4ea610909.bindTooltip(
     function(layer){
     let div = L.DomUtil.create('div');
     
@@ -220,7 +244,7 @@
 });
                      
     
-    geo_json_058b33f953db3b8a8361363a34b26250.bindPopup(
+    geo_json_2498f1ad7107e66807f02ab4ea610909.bindPopup(
     function(layer){
     let div = L.DomUtil.create('div');
     
@@ -254,30 +278,30 @@
 });
                      
     
-            geo_json_058b33f953db3b8a8361363a34b26250.addTo(feature_group_sub_group_b10b5ffc5a5df620e81bcffefb1dc6e9);
+            geo_json_2498f1ad7107e66807f02ab4ea610909.addTo(feature_group_sub_group_e1787622acaf5c2a4c4b5fe336172bb5);
         
     
-            feature_group_sub_group_b10b5ffc5a5df620e81bcffefb1dc6e9.addTo(map_57a4f7dd8942e2e5b03ca522dab8e56c);
+            feature_group_sub_group_e1787622acaf5c2a4c4b5fe336172bb5.addTo(map_6f4750cd67c2b3e95117138b034d992d);
         
     
-            var geo_json_058b33f953db3b8a8361363a34b26250searchControl = new L.Control.Search({
-                layer: geo_json_058b33f953db3b8a8361363a34b26250,
+            var geo_json_2498f1ad7107e66807f02ab4ea610909searchControl = new L.Control.Search({
+                layer: geo_json_2498f1ad7107e66807f02ab4ea610909,
                 
                 propertyName: 'NOMBRE',
                 
-                collapsed: false,
-                textPlaceholder: 'Nombre del Centro',
+                collapsed: true,
+                textPlaceholder: 'Buscar por nombre del centro',
                 position:'topleft',
             
-                marker: false,
-                moveToLocation: function(latlng, title, map) {
-                var zoom =  map.getBoundsZoom(latlng.layer.getBounds()) 
-                    map.flyTo(latlng, zoom); // access the zoom
-                }
+                initial: false,
+                
+                zoom: 20,
+                
+                hideMarkerOnCollapse: true
             
                 });
-                geo_json_058b33f953db3b8a8361363a34b26250searchControl.on('search:locationfound', function(e) {
-                    geo_json_058b33f953db3b8a8361363a34b26250.setStyle(function(feature){
+                geo_json_2498f1ad7107e66807f02ab4ea610909searchControl.on('search:locationfound', function(e) {
+                    geo_json_2498f1ad7107e66807f02ab4ea610909.setStyle(function(feature){
                         return feature.properties.style
                     })
                     
@@ -288,16 +312,16 @@
                     if(e.layer._popup)
                         e.layer.openPopup();
                 })
-                geo_json_058b33f953db3b8a8361363a34b26250searchControl.on('search:collapsed', function(e) {
-                        geo_json_058b33f953db3b8a8361363a34b26250.setStyle(function(feature){
+                geo_json_2498f1ad7107e66807f02ab4ea610909searchControl.on('search:collapsed', function(e) {
+                        geo_json_2498f1ad7107e66807f02ab4ea610909.setStyle(function(feature){
                             return feature.properties.style
                     });
                 });
-            map_57a4f7dd8942e2e5b03ca522dab8e56c.addControl( geo_json_058b33f953db3b8a8361363a34b26250searchControl );
+            map_6f4750cd67c2b3e95117138b034d992d.addControl( geo_json_2498f1ad7107e66807f02ab4ea610909searchControl );
 
         
     
-            var mouse_position_1c06c2464d0d066abc33f40bf574fd33 = new L.Control.MousePosition(
+            var mouse_position_b729631f61d30b5a2055ca51e17e5051 = new L.Control.MousePosition(
                 {
   "position": "bottomright",
   "separator": " : ",
@@ -307,14 +331,14 @@
   "prefix": "",
 }
             );
-            mouse_position_1c06c2464d0d066abc33f40bf574fd33.options["latFormatter"] =
+            mouse_position_b729631f61d30b5a2055ca51e17e5051.options["latFormatter"] =
                 undefined;
-            mouse_position_1c06c2464d0d066abc33f40bf574fd33.options["lngFormatter"] =
+            mouse_position_b729631f61d30b5a2055ca51e17e5051.options["lngFormatter"] =
                 undefined;
-            map_57a4f7dd8942e2e5b03ca522dab8e56c.addControl(mouse_position_1c06c2464d0d066abc33f40bf574fd33);
+            map_6f4750cd67c2b3e95117138b034d992d.addControl(mouse_position_b729631f61d30b5a2055ca51e17e5051);
         
     
-            var tile_layer_03685f3cdab57f6df8346b94b7027a24 = L.tileLayer(
+            var tile_layer_de50ceb56c10ad872b4bf86ad9d7f3b8 = L.tileLayer(
                 "http://mt0.google.com/vt/lyrs=s\u0026hl=en\u0026x={x}\u0026y={y}\u0026z={z}",
                 {
   "minZoom": 0,
@@ -331,24 +355,24 @@
             );
         
     
-            var layer_control_6ff5b3c17c110ed113d3889e5ee96215_layers = {
+            var layer_control_1fc2f4d594a35b06e72cba1e1d5642e8_layers = {
                 base_layers : {
-                    "openstreetmap" : tile_layer_0b0caaaa899ea749d4040108393791dd,
-                    "Sat\u00e9lite" : tile_layer_03685f3cdab57f6df8346b94b7027a24,
+                    "openstreetmap" : tile_layer_6667b4e08e1b0da918ab76f13522d144,
+                    "Sat\u00e9lite" : tile_layer_de50ceb56c10ad872b4bf86ad9d7f3b8,
                 },
                 overlays :  {
-                    "Centros educativos" : feature_group_sub_group_b10b5ffc5a5df620e81bcffefb1dc6e9,
+                    "Centros educativos" : feature_group_sub_group_e1787622acaf5c2a4c4b5fe336172bb5,
                 },
             };
-            let layer_control_6ff5b3c17c110ed113d3889e5ee96215 = L.control.layers(
-                layer_control_6ff5b3c17c110ed113d3889e5ee96215_layers.base_layers,
-                layer_control_6ff5b3c17c110ed113d3889e5ee96215_layers.overlays,
+            let layer_control_1fc2f4d594a35b06e72cba1e1d5642e8 = L.control.layers(
+                layer_control_1fc2f4d594a35b06e72cba1e1d5642e8_layers.base_layers,
+                layer_control_1fc2f4d594a35b06e72cba1e1d5642e8_layers.overlays,
                 {
   "position": "topright",
   "collapsed": true,
   "autoZIndex": true,
 }
-            ).addTo(map_57a4f7dd8942e2e5b03ca522dab8e56c);
+            ).addTo(map_6f4750cd67c2b3e95117138b034d992d);
 
         
 </script>
